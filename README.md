@@ -1,6 +1,6 @@
 # Abhinav Mishra | Portfolio
 
-Portfolio of Abhinav Mishra, Senior SEO Specialist in Jaipur, India, working across technical SEO, AI search optimization (AEO/GEO), international websites and paid acquisition.
+Portfolio of Abhinav Mishra, Performance Marketer in Jaipur, India, working across Google Ads, Meta Ads, SEO and AI search.
 
 **Live site:** https://abhinavmishra81127-tech.github.io/portfolio/
 
