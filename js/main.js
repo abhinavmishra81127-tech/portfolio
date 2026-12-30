@@ -472,7 +472,7 @@
       tile('', 'tel:' + PHONE, 'phone', 'Call', PHONE_FMT) +
       tile('wide', 'mailto:' + EMAIL, 'mail', 'Email', EMAIL) +
       tile('', 'https://linkedin.com/in/abhinavmishra000', 'li', 'LinkedIn', 'in/abhinavmishra000', true) +
-      tile('', 'https://github.com/abhinavmishraaa', 'gh', 'GitHub', 'abhinavmishraaa', true) +
+      tile('', 'https://github.com/abhinavmishra81127-tech', 'gh', 'GitHub', 'abhinavmishra81127-tech', true) +
       '</div>'
     );
   }
